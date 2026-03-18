@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dimora Prototype</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <button class="brand nav-trigger" data-target="home">
+          <span class="brand-mark">EH</span>
+          <span>
+            <strong>Dimora</strong>
+            <small>Trusted housing for modern renters</small>
+          </span>
+        </button>
+
+        <nav class="topnav">
+          <button class="nav-trigger" data-target="home">Home</button>
+          <button class="nav-trigger" data-target="results">Search Housing</button>
+          <button class="nav-trigger" data-target="saved">Saved Listings</button>
+          <button class="nav-trigger" data-target="dashboard">My Bookings</button>
+          <button class="nav-trigger" data-target="support">Help</button>
+          <button class="nav-trigger topnav-accent" data-target="auth">Log In / Sign Up</button>
+        </nav>
+      </header>
+
+      <button class="support-fab nav-trigger" data-target="support">
+        Support replies in under 2 hours
+      </button>
+
+      <main class="device-frame">
+        <section class="screen is-active" id="home">
+          <div class="hero-card">
+            <div class="eyebrow">Built for remote renters</div>
+            <h1>Find verified housing safely before arrival.</h1>
+            <p>
+              Verified listings, trusted landlords, secure payment protection,
+              clear refund rules, and support built for international students.
+            </p>
+
+            <div class="hero-search">
+              <label>
+                City
+                <input type="text" value="Stockholm" />
+              </label>
+              <label>
+                Move-in date
+                <input type="text" value="2026-08-25" />
+              </label>
+              <label>
+                Stay duration
+                <select>
+                  <option>4 months</option>
+                  <option>1 semester</option>
+                  <option>6 months</option>
+                </select>
+              </label>
+              <label>
+                Budget
+                <select>
+                  <option>Up to €900 / month</option>
+                  <option>Up to €1,100 / month</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="hero-actions">
+              <button class="primary-button nav-trigger" data-target="results">
+                Search housing
+              </button>
+              <button class="secondary-button nav-trigger" data-target="how-it-works">
+                How it works
+              </button>
+            </div>
+          </div>
+
+          <div class="trust-strip four-col">
+            <article>
+              <strong>Verified listing</strong>
+              <p>Property and documents checked before publication.</p>
+            </article>
+            <article>
+              <strong>Secure payment</strong>
+              <p>Funds are held until the renter confirms safe arrival.</p>
+            </article>
+            <article>
+              <strong>Refund policy</strong>
+              <p>Clear rules if the property does not match the listing.</p>
+            </article>
+            <article>
+              <strong>Fast support</strong>
+              <p>Student support team available throughout booking.</p>
+            </article>
+          </div>
+
+          <div class="two-column-block">
+            <article class="panel">
+              <h3>Why renters feel more confident booking with Dimora</h3>
+              <div class="compare-grid">
+                <div class="compare-good">
+                  <strong>Dimora</strong>
+                  <ul class="feature-list">
+                    <li>Verified landlords and managed properties</li>
+                    <li>Protected payment release after arrival</li>
+                    <li>Visible refund and dispute rules</li>
+                    <li>Booking support before and after payment</li>
+                  </ul>
+                </div>
+                <div class="compare-risk">
+                  <strong>Risky alternatives</strong>
+                  <ul class="feature-list">
+                    <li>Unknown host identity</li>
+                    <li>Money sent directly before arrival</li>
+                    <li>Unclear cancellation terms</li>
+                    <li>Little or no dispute support</li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+
+            <article class="panel">
+              <h3>Student reassurance</h3>
+              <div class="quote-card">
+                <p>
+                  “I booked from Germany before my exchange term. The payment
+                  protection was the reason I trusted it.”
+                </p>
+                <strong>Leonie, Erasmus student</strong>
+              </div>
+              <div class="quote-card">
+                <p>
+                  “Seeing the refund rules and verified host badge made the
+                  decision much less stressful.”
+                </p>
+                <strong>Mateo, incoming master’s student</strong>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="screen" id="how-it-works">
+          <div class="screen-header">
+            <div>
+              <div class="eyebrow">How it works</div>
+              <h2>Low-stress booking in four steps</h2>
+            </div>
+            <button class="text-button nav-trigger" data-target="home">Back to home</button>
+          </div>
+
+          <div class="trust-strip four-col">
+            <article>
+              <strong>1. Search verified housing</strong>
+              <p>Filter by city, budget, furnishing, distance, and refund policy.</p>
+            </article>
+            <article>
+              <strong>2. Review trust details</strong>
+              <p>Check verification, price breakdown, support, and payment flow.</p>
+            </article>
+            <article>
+              <strong>3. Sign in and book</strong>
+              <p>Create a low-effort account and complete guided booking steps.</p>
+            </article>
+            <article>
+              <strong>4. Arrive with protection</strong>
+              <p>Your booking dashboard keeps next steps, support, and documents clear.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="screen" id="results">
+          <div class="screen-header">
+            <div>
+              <div class="eyebrow">Search and filter</div>
+              <h2>Verified results in Stockholm</h2>
+            </div>
+            <button class="text-button nav-trigger" data-target="support">Need help choosing?</button>
+          </div>
+
+          <div class="results-layout">
+            <aside class="panel filter-panel">
+              <div class="filter-panel-header">
+                <h3>Filters</h3>
+                <span class="filter-count">4 active</span>
+              </div>
+
+              <div class="filter-group">
+                <div class="filter-group-title">Stay details</div>
+                <label>
+                  City
+                  <input type="text" value="Stockholm" />
+                </label>
+                <label>
+                  Move-in date
+                  <input type="text" value="2026-08-25" />
+                </label>
+                <label>
+                  Move-out / duration
+                  <input type="text" value="4 months" />
+                </label>
+              </div>
+
+              <div class="filter-group">
+                <div class="filter-group-title">Budget and type</div>
+                <label>
+                  Budget range
+                  <select>
+                    <option>€500 - €900</option>
+                    <option>€900 - €1,200</option>
+                  </select>
+                </label>
+                <label>
+                  Room type
+                  <select>
+                    <option>Private room</option>
+                    <option>Studio</option>
+                  </select>
+                </label>
+                <label>
+                  Distance to university
+                  <select>
+                    <option>Within 20 minutes</option>
+                    <option>Within 30 minutes</option>
+                  </select>
+                </label>
+              </div>
+
+              <div class="filter-group">
+                <div class="filter-group-title">Preferences</div>
+                <label class="toggle-row">
+                  <span>Verified listings only</span>
+                  <input type="checkbox" checked />
+                </label>
+                <label class="toggle-row">
+                  <span>Refundable only</span>
+                  <input type="checkbox" checked />
+                </label>
+                <label class="toggle-row">
+                  <span>Furnished only</span>
+                  <input type="checkbox" checked />
+                </label>
+                <label class="toggle-row">
+                  <span>Bills included</span>
+                  <input type="checkbox" checked />
+                </label>
+              </div>
+            </aside>
+
+            <div class="listing-grid">
+              <article class="listing-card featured">
+                <div class="listing-photo listing-photo-city"></div>
+                <div class="listing-content">
+                  <div class="listing-row">
+                    <h3>Sodermalm Student Studio</h3>
+                    <button class="save-chip nav-trigger" data-target="saved">Save</button>
+                  </div>
+                  <div class="badge-row">
+                    <span class="badge verified">Verified listing</span>
+                    <span class="badge protected">Refund protected</span>
+                  </div>
+                  <p class="listing-summary">
+                    Furnished studio with kitchenette, utilities included, and secure entry.
+                  </p>
+                  <div class="listing-meta stacked">
+                    <span>€820 / month</span>
+                    <span>Expected total €3,400</span>
+                    <span>12 min to Stockholm University</span>
+                    <span>Studio</span>
+                    <span>Available from Aug 25</span>
+                    <span>4.8 from 32 student stays</span>
+                  </div>
+                  <div class="button-row">
+                    <button class="secondary-button nav-trigger" data-target="saved">
+                      Compare
+                    </button>
+                    <button class="primary-button nav-trigger" data-target="details">
+                      View details
+                    </button>
+                  </div>
+                </div>
+              </article>
+
+              <article class="listing-card">
+                <div class="listing-photo gradient-two"></div>
+                <div class="listing-content">
+                  <div class="listing-row">
+                    <h3>Kungsholmen Shared Flat</h3>
+                    <button class="save-chip nav-trigger" data-target="saved">Save</button>
+                  </div>
+                  <div class="badge-row">
+                    <span class="badge verified">Verified manager</span>
+                    <span class="badge protected">Secure booking</span>
+                  </div>
+                  <p class="listing-summary">Private room in a furnished shared flat near metro.</p>
+                  <div class="listing-meta stacked">
+                    <span>€690 / month</span>
+                    <span>Expected total €2,960</span>
+                    <span>18 min to KTH</span>
+                    <span>Private room</span>
+                    <span>Available immediately</span>
+                    <span>4.6 rating</span>
+                  </div>
+                  <button class="secondary-button nav-trigger" data-target="details">
+                    View details
+                  </button>
+                </div>
+              </article>
+
+              <article class="listing-card">
+                <div class="listing-photo gradient-three"></div>
+                <div class="listing-content">
+                  <div class="listing-row">
+                    <h3>Central Campus Room</h3>
+                    <button class="save-chip nav-trigger" data-target="saved">Save</button>
+                  </div>
+                  <div class="badge-row">
+                    <span class="badge verified">Verified listing</span>
+                    <span class="badge protected">Bills included</span>
+                  </div>
+                  <p class="listing-summary">Quiet student room with laundry access and flexible stay.</p>
+                  <div class="listing-meta stacked">
+                    <span>€760 / month</span>
+                    <span>Expected total €3,120</span>
+                    <span>9 min to SSE</span>
+                    <span>Private room</span>
+                    <span>Available Sep 1</span>
+                    <span>4.7 rating</span>
+                  </div>
+                  <button class="secondary-button nav-trigger" data-target="details">
+                    View details
+                  </button>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="screen" id="details">
+          <div class="screen-header">
+            <div>
+              <div class="eyebrow">Listing details</div>
+              <h2>Sodermalm Student Studio</h2>
+            </div>
+            <div class="button-row">
+              <button class="text-button nav-trigger" data-target="saved">Save / compare</button>
+              <button class="text-button nav-trigger" data-target="support">Ask support</button>
+            </div>
+          </div>
+
+          <div class="details-layout">
+            <div>
+              <div class="gallery-main gradient-one"></div>
+              <div class="gallery-row">
+                <div class="gallery-thumb gradient-two"></div>
+                <div class="gallery-thumb gradient-three"></div>
+                <div class="gallery-thumb gradient-four"></div>
+              </div>
+            </div>
+
+            <aside class="panel sticky-panel">
+              <div class="price-row">
+                <strong>€820 / month</strong>
+                <span class="badge">4.8 rating</span>
+              </div>
+              <div class="summary-row">
+                <span>Estimated total</span>
+                <strong>€3,400</strong>
+              </div>
+              <div class="summary-row">
+                <span>Room type</span>
+                <strong>Studio</strong>
+              </div>
+              <div class="summary-row">
+                <span>Availability</span>
+                <strong>Aug 25, 2026</strong>
+              </div>
+              <div class="badge-row">
+                <span class="badge verified">Verified landlord</span>
+                <span class="badge protected">Refund policy shown</span>
+              </div>
+              <button class="primary-button nav-trigger full-width" data-target="auth">
+                Reserve safely
+              </button>
+              <button class="secondary-button nav-trigger full-width" data-target="support">
+                Contact support
+              </button>
+            </aside>
+          </div>
+
+          <div class="details-trust-grid">
+            <article class="panel">
+              <h3>Property and room details</h3>
+              <p>
+                Furnished private studio in Sodermalm with kitchenette, desk,
+                high-speed Wi-Fi, laundry access, and secure coded entry.
+              </p>
+              <ul class="feature-list">
+                <li>Approximate area: Medborgarplatsen, Stockholm</li>
+                <li>12 minutes to Stockholm University</li>
+                <li>Bills included in monthly price</li>
+                <li>Available for semester stays</li>
+              </ul>
+            </article>
+
+            <article class="panel">
+              <h3>Verification</h3>
+              <ul class="feature-list">
+                <li>Landlord identity checked</li>
+                <li>Property documents checked</li>
+                <li>Listing photos reviewed</li>
+                <li>Managed by a verified student housing partner</li>
+              </ul>
+            </article>
+
+            <article class="panel">
+              <h3>What happens to your payment</h3>
+              <p>
+                The platform holds the booking amount in a protected account.
+                Funds are released only after you receive access and confirm the
+                listing matches what was promised.
+              </p>
+            </article>
+
+            <article class="panel">
+              <h3>Refund and dispute rules</h3>
+              <p>
+                If the property is materially different, unavailable, or the
+                host cancels, support can pause fund release and review a refund
+                request based on submitted evidence.
+              </p>
+            </article>
+
+            <article class="panel">
+              <h3>Support</h3>
+              <p>Live support every day. Typical response time: under 2 hours.</p>
+              <p>Email, in-platform messaging, and dispute reporting available.</p>
+            </article>
+
+            <article class="panel">
+              <h3>Area preview and trust indicators</h3>
+              <div class="map-card">
+                Medborgarplatsen station nearby, student-safe area, 2 direct transit lines.
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="screen" id="auth">
+          <div class="screen-header">
+            <div>
+              <div class="eyebrow">Account access</div>
+              <h2>Create your account to save verified listings and book securely</h2>
+            </div>
+            <button class="text-button nav-trigger" data-target="details">Back to listing</button>
+          </div>
+
+          <div class="two-column-block">
+            <article class="panel">
+              <div class="tab-row">
+                <button class="tab-button is-active" data-auth-tab="signup">Sign up</button>
+                <button class="tab-button" data-auth-tab="login">Log in</button>
+              </div>
+
+              <div class="auth-panel is-active" id="signup-panel">
+                <label>
+                  Email
+                  <input type="email" value="alex@studentmail.com" />
+                </label>
+                <label>
+                  Password
+                  <input type="password" value="password123" />
+                </label>
+                <label>
+                  Country / nationality (optional)
+                  <input type="text" value="Germany" />
+                </label>
+                <label>
+                  Role
+                  <select>
+                    <option>Renter</option>
+                    <option>Landlord</option>
+                  </select>
+                </label>
+                <button class="primary-button nav-trigger full-width" data-target="booking-details">
+                  Continue to booking
+                </button>
+              </div>
+
+              <div class="auth-panel" id="login-panel">
+                <label>
+                  Email
+                  <input type="email" value="alex@studentmail.com" />
+                </label>
+                <label>
+                  Password
+                  <input type="password" value="password123" />
+                </label>
+                <div class="inline-link-row">
+                  <button class="text-link">Forgot password?</button>
+                </div>
+                <button class="primary-button nav-trigger full-width" data-target="booking-details">
+                  Log in and continue
+                </button>
+              </div>
+            </article>
+
+            <article class="panel">
+              <h3>Why sign in now</h3>
+              <ul class="feature-list">
+                <li>Save favorite listings and compare options</li>
+                <li>Message support and review booking documents</li>
+                <li>Continue to a protected payment step</li>
+                <li>Track your booking after confirmation</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <section class="screen" id="booking-details">
+          <div class="screen-header">
+            <div>
+              <div class="eyebrow">Booking step 1</div>
+              <h2>Personal details and booking request</h2>
+            </div>
+            <button class="text-button nav-trigger" data-target="support">Need help?</button>
+          </div>
+
+          <div class="booking-layout">
+            <div>
+              <div class="stepper">
+                <div class="step is-active">1. Personal details</div>
+                <div class="step">2. Protection and payment</div>
+                <div class="step">3. Confirmation</div>
+              </div>
+
+              <div class="panel form-grid">
+                <label>
+                  Full name
+                  <input type="text" value="Alex Johnson" />
+                </label>
+                <label>
+                  University
+                  <input type="text" value="Stockholm University" />
+                </label>
+                <label>
+                  Nationality
+                  <input type="text" value="German" />
+                </label>
+                <label>
+                  Phone number
+                  <input type="text" value="+49 151 2200 0000" />
+                </label>
+                <label>
+                  Arrival date
+                  <input type="text" value="2026-08-25" />
+                </label>
+                <label>
+                  Expected move-out date
+                  <input type="text" value="2026-12-20" />
+                </label>
+                <label class="full-span">
+                  Upload required document
+                  <input type="text" value="Passport copy selected" />
+                </label>
+                <label class="full-span">
+                  Notes for landlord
+                  <input type="text" value="I will arrive from Berlin on Aug 25." />
+                </label>
+              </div>
+
+              <div class="notice-card">
+                <strong>What happens next</strong>
+                <p>
+                  You will review price, protection terms, refund policy, and
+                  payment handling before any payment is confirmed.
+                </p>
+              </div>
+
+              <button class="primary-button nav-trigger full-width" data-target="booking-payment">
+                Continue to payment step
+              </button>
+            </div>
+
+            <aside class="panel sticky-panel">
+              <h3>Booking summary</h3>
+              <div class="summary-row">
+                <span>Listing</span>
+                <strong>Sodermalm Student Studio</strong>
+              </div>
+              <div class="summary-row">
+                <span>Stay</span>
+                <strong>Aug 25 - Dec 20</strong>
+              </div>
+              <div class="summary-row">
+                <span>Verification</span>
+                <strong>Landlord + property checked</strong>
+              </div>
+              <div class="summary-row">
+                <span>Support</span>
+                <strong>Replies under 2 hours</strong>
+              </div>
+            </aside>
+          </div>
+        </section>
+
+        <section class="screen" id="booking-payment">
+          <div class="screen-header">
+            <div>
+              <div class="eyebrow">Booking step 2</div>
+              <h2>Protection summary and secure payment</h2>
+            </div>
+            <button class="text-button nav-trigger" data-target="booking-details">Back</button>
+          </div>
+
+          <div class="booking-layout">
+            <div>
+              <div class="stepper">
+                <div class="step is-complete">1. Personal details</div>
+                <div class="step is-active">2. Protection and payment</div>
+                <div class="step">3. Confirmation</div>
+              </div>
+
+              <div class="panel payment-grid">
+                <div class="panel-section">
+                  <h3>Transparent price summary</h3>
+                  <div class="summary-row"><span>Monthly rent</span><strong>€820 x 4</strong></div>
+                  <div class="summary-row"><span>Booking amount due now</span><strong>€820</strong></div>
+                  <div class="summary-row"><span>Platform fee</span><strong>€120</strong></div>
+                  <div class="summary-row"><span>Deposit</span><strong>€0 today</strong></div>
+                  <div class="summary-row total"><span>Expected total cost</span><strong>€3,400</strong></div>
+                </div>
+
+                <div class="panel-section">
+                  <h3>Before you pay</h3>
+                  <ul class="feature-list">
+                    <li>Verification status: landlord and property verified</li>
+                    <li>Refund rule: funds can be paused if the listing is misrepresented</li>
+                    <li>Support contact: live support and dispute form included</li>
+                    <li>Release condition: payment is released after check-in confirmation</li>
+                  </ul>
+                </div>
+
+                <div class="panel-section">
+                  <h3>Payment method</h3>
+                  <label>
+                    Cardholder name
+                    <input type="text" value="Alex Johnson" />
+                  </label>
+                  <label>
+                    Card number
+                    <input type="text" value="4242 4242 4242 4242" />
+                  </label>
+                  <div class="dual-inputs">
+                    <label>
+                      Expiry
+                      <input type="text" value="08/28" />
+                    </label>
+                    <label>
+                      CVC
+                      <input type="text" value="123" />
+                    </label>
+                  </div>
+                  <label class="toggle-row">
+                    <span>I understand the refund and payment protection terms</span>
+                    <input type="checkbox" checked />
+                  </label>
+                </div>
+              </div>
+
+              <button class="primary-button nav-trigger full-width" data-target="confirmation">
+                Confirm and pay securely
+              </button>
+            </div>
+
+            <aside class="panel sticky-panel">
+              <h3>Protected booking summary</h3>
+              <div class="summary-row">
+                <span>Booking amount today</span>
+                <strong>€940</strong>
+              </div>
+              <div class="summary-row">
+                <span>Refund policy</span>
+                <strong>Visible and reviewable</strong>
+              </div>
+              <div class="summary-row">
+                <span>Payment release</span>
+                <strong>After arrival confirmation</strong>
+              </div>
+              <div class="summary-row">
+                <span>Support</span>
+                <strong>support@dimora.demo</strong>
+              </div>
+            </aside>
+          </div>
+        </section>
+
+        <section class="screen" id="confirmation">
+          <div class="success-panel">
+            <div class="success-mark">✓</div>
+            <div class="eyebrow">Booking confirmed</div>
+            <h2>Your booking is protected.</h2>
+            <p>
+              Your landlord is verified, your payment is protected until arrival,
+              and support remains available throughout the move-in process.
+            </p>
+          </div>
+
+          <div class="two-column-block">
+            <article class="panel">
+              <h3>Confirmation details</h3>
+              <div class="summary-row"><span>Booking reference</span><strong>DIM-20481-STH</strong></div>
+              <div class="summary-row"><span>Payment status</span><strong>Held securely</strong></div>
+              <div class="summary-row"><span>Landlord</span><strong>Maria Lind, verified</strong></div>
+              <div class="summary-row"><span>Next step</span><strong>Check-in details 48h before arrival</strong></div>
+            </article>
+
+            <article class="panel">
+              <h3>Next actions</h3>
+              <ul class="feature-list">
+                <li>Open your booking dashboard</li>
+                <li>Review documents and support options</li>
+                <li>Track check-in instructions and arrival checklist</li>
+              </ul>
+              <div class="button-row">
+                <button class="secondary-button nav-trigger" data-target="support">Contact support</button>
+                <button class="primary-button nav-trigger" data-target="dashboard">Open dashboard</button>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="screen" id="dashboard">
+          <div class="screen-header">
+            <div>
+              <div class="eyebrow">Booking dashboard</div>
+              <h2>My booking and next steps</h2>
+            </div>
+            <button class="text-button nav-trigger" data-target="support">Support</button>
+          </div>
+
+          <div class="support-grid">
+            <article class="panel">
+              <h3>Booking status</h3>
+              <p>Protected booking confirmed</p>
+              <p>Landlord verified</p>
+              <p>Check-in pending arrival</p>
+            </article>
+            <article class="panel">
+              <h3>Listing summary</h3>
+              <p>Sodermalm Student Studio</p>
+              <p>Aug 25 - Dec 20, 2026</p>
+              <p>12 min to university</p>
+            </article>
+            <article class="panel">
+              <h3>Payment status</h3>
+              <p>€940 received</p>
+              <p>Held securely until arrival confirmation</p>
+            </article>
+            <article class="panel">
+              <h3>Refund / dispute</h3>
+              <p>Dispute reporting remains available until move-in is completed.</p>
+            </article>
+            <article class="panel">
+              <h3>Messages and support</h3>
+              <p>Support reply target: under 2 hours</p>
+              <p>Secure message thread available</p>
+            </article>
+            <article class="panel">
+              <h3>Documents and contract</h3>
+              <p>Rental summary</p>
+              <p>Identity document uploaded</p>
+              <p>Contract ready for review</p>
+            </article>
+            <article class="panel">
+              <h3>Arrival checklist</h3>
+              <p>Receive check-in instructions</p>
+              <p>Confirm arrival date</p>
+              <p>Submit move-in confirmation</p>
+            </article>
+            <article class="panel">
+              <h3>Add-on services</h3>
+              <p>Insurance partner</p>
+              <p>Airport pickup</p>
+              <p>Guarantor support</p>
+            </article>
+            <article class="panel emphasis-card">
+              <h3>Why this feels safer</h3>
+              <p>Your booking is protected.</p>
+              <p>Your landlord is verified.</p>
+              <p>Support available within 2 hours.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="screen" id="saved">
+          <div class="screen-header">
+            <div>
+              <div class="eyebrow">Saved and compare</div>
+              <h2>Shortlisted listings</h2>
+            </div>
+            <button class="text-button nav-trigger" data-target="results">Back to results</button>
+          </div>
+
+          <div class="compare-table">
+            <div class="compare-header">Listing</div>
+            <div class="compare-header">Price</div>
+            <div class="compare-header">Distance</div>
+            <div class="compare-header">Verification</div>
+            <div class="compare-header">Refund terms</div>
+            <div class="compare-header">Furnished</div>
+
+            <div>Sodermalm Student Studio</div>
+            <div>€820 / month</div>
+            <div>12 min</div>
+            <div>Landlord + property verified</div>
+            <div>Protected after check-in review</div>
+            <div>Yes</div>
+
+            <div>Kungsholmen Shared Flat</div>
+            <div>€690 / month</div>
+            <div>18 min</div>
+            <div>Verified manager</div>
+            <div>Refundable before move-in</div>
+            <div>Yes</div>
+          </div>
+        </section>
+
+        <section class="screen" id="support">
+          <div class="screen-header">
+            <div>
+              <div class="eyebrow">Help center</div>
+              <h2>Support during the full journey</h2>
+            </div>
+            <button class="text-button nav-trigger" data-target="dashboard">Go to dashboard</button>
+          </div>
+
+          <div class="support-grid">
+            <article class="panel">
+              <h3>FAQ</h3>
+              <ul class="feature-list">
+                <li>How secure payment protection works</li>
+                <li>What counts as listing mismatch</li>
+                <li>When refunds can be requested</li>
+              </ul>
+            </article>
+
+            <article class="panel">
+              <h3>Contact support</h3>
+              <p>Email: support@dimora.demo</p>
+              <p>Chat: available in dashboard</p>
+              <p>Expected response time: under 2 hours</p>
+            </article>
+
+            <article class="panel">
+              <h3>Report issue / dispute</h3>
+              <label>
+                Issue type
+                <select>
+                  <option>Listing mismatch</option>
+                  <option>Host cancellation</option>
+                  <option>Payment question</option>
+                </select>
+              </label>
+              <label>
+                Summary
+                <input type="text" value="I need help understanding refund protection." />
+              </label>
+              <button class="secondary-button">Submit issue</button>
+            </article>
+
+            <article class="panel">
+              <h3>Refund policy summary</h3>
+              <p>
+                Protected payments can be paused while support reviews evidence
+                related to misrepresentation, denied access, or host-side cancellation.
+              </p>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <button class="nav-trigger" data-target="home">Home</button>
+        <button class="nav-trigger" data-target="results">Search</button>
+        <button class="nav-trigger" data-target="saved">Saved</button>
+        <button class="nav-trigger" data-target="dashboard">Bookings</button>
+        <button class="nav-trigger" data-target="support">Help</button>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
