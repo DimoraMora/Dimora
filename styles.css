@@ -24,7 +24,7 @@
   --radius-lg: 20px;
   --radius-md: 16px;
   --radius-sm: 12px;
-  --container: 1320px;
+  --container: 1680px;
   --ease: 180ms cubic-bezier(0.2, 0.9, 0.2, 1);
 }
 
@@ -89,7 +89,7 @@ select:focus-visible {
 .app-shell {
   max-width: var(--container);
   margin: 0 auto;
-  padding: 24px;
+  padding: 24px clamp(24px, 3vw, 40px);
 }
 
 .topbar,
@@ -257,7 +257,7 @@ select:focus-visible {
 
 .screen {
   display: none;
-  padding: 32px;
+  padding: clamp(32px, 3vw, 44px);
   border-radius: var(--radius-xl);
   box-shadow: var(--shadow-md);
 }
@@ -319,12 +319,7 @@ select:focus-visible {
 }
 
 .eyebrow {
-  margin-bottom: 14px;
-  color: var(--primary);
-  font-size: 0.78rem;
-  font-weight: 700;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  display: none;
 }
 
 .hero-search,
@@ -497,7 +492,8 @@ select:focus-visible {
 }
 
 .booking-layout {
-  grid-template-columns: minmax(0, 1.2fr) minmax(300px, 0.8fr);
+  grid-template-columns: minmax(0, 1.55fr) minmax(360px, 0.95fr);
+  gap: 28px;
 }
 
 .form-grid {
@@ -505,7 +501,8 @@ select:focus-visible {
 }
 
 .payment-grid {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(240px, 1fr));
+  gap: 24px;
 }
 
 .gallery-row {
@@ -652,11 +649,33 @@ select:focus {
 .screen-header {
   justify-content: space-between;
   gap: 14px;
-  margin-bottom: 24px;
+  margin-bottom: 30px;
 }
 
 .screen-header p {
   margin: 6px 0 0;
+}
+
+#booking-details .screen-header {
+  margin-bottom: 22px;
+}
+
+#booking-details .screen-header h2 {
+  font-size: clamp(1.65rem, 2.4vw, 2.35rem);
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+}
+
+#booking-details .stepper {
+  margin-bottom: 18px;
+}
+
+#booking-details .panel.form-grid {
+  padding: 22px;
+}
+
+#booking-details .notice-card {
+  margin-top: 14px;
 }
 
 .compare-grid {
@@ -705,7 +724,35 @@ select:focus {
 .listing-photo-city {
   background:
     linear-gradient(180deg, rgba(15, 23, 42, 0.08), rgba(15, 23, 42, 0.18)),
-    url("./gf.jpg") center center / cover no-repeat;
+    url("./images/gf.jpg") center center / cover no-repeat;
+}
+
+.listing-photo-shared-flat {
+  background:
+    linear-gradient(180deg, rgba(15, 23, 42, 0.06), rgba(15, 23, 42, 0.14)),
+    url("./images/1.jpg") center center / cover no-repeat;
+}
+
+.listing-photo-campus-room {
+  background:
+    linear-gradient(180deg, rgba(15, 23, 42, 0.06), rgba(15, 23, 42, 0.14)),
+    url("./images/2.jpg") center center / cover no-repeat;
+}
+
+.gallery-main-room {
+  background: url("./images/3.jpg") center center / cover no-repeat;
+}
+
+.gallery-thumb-living {
+  background: url("./images/4.jpg") center center / cover no-repeat;
+}
+
+.gallery-thumb-kitchen {
+  background: url("./images/5.jpg") center center / cover no-repeat;
+}
+
+.gallery-thumb-exterior {
+  background: url("./images/6.jpg") center center / cover no-repeat;
 }
 
 .listing-content {
@@ -808,11 +855,20 @@ select:focus {
   margin-top: 10px;
 }
 
+.auth-panel {
+  display: none;
+}
+
+.auth-panel.is-active {
+  display: grid;
+  gap: 12px;
+}
+
 .stepper {
   display: flex;
   gap: 10px;
   flex-wrap: wrap;
-  margin-bottom: 16px;
+  margin-bottom: 22px;
 }
 
 .step {
@@ -853,6 +909,7 @@ select:focus {
 }
 
 .panel-section {
+  height: 100%;
   background: var(--surface-muted);
 }
 
@@ -906,6 +963,30 @@ select:focus {
 
 .emphasis-card p {
   color: rgba(255, 255, 255, 0.8);
+}
+
+.empty-state-panel {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 40px;
+  text-align: center;
+  background:
+    radial-gradient(circle at top, rgba(37, 99, 235, 0.08), transparent 34%),
+    linear-gradient(180deg, #ffffff 0%, #f8fbff 100%);
+}
+
+.empty-state-panel p {
+  max-width: 560px;
+  margin: 0 auto;
+}
+
+.empty-state-panel .listing-meta {
+  justify-content: center;
+  margin: 24px 0 28px;
+}
+
+.empty-state-panel .button-row {
+  justify-content: center;
 }
 
 .compare-table {

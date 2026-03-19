@@ -10,7 +10,7 @@
     <div class="app-shell">
       <header class="topbar">
         <button class="brand nav-trigger" data-target="home">
-          <span class="brand-mark">EH</span>
+          <span class="brand-mark">D</span>
           <span>
             <strong>Dimora</strong>
             <small>Trusted housing for modern renters</small>
@@ -37,8 +37,8 @@
             <div class="eyebrow">Built for remote renters</div>
             <h1>Find verified housing safely before arrival.</h1>
             <p>
-              Verified listings, trusted landlords, secure payment protection,
-              clear refund rules, and support built for international students.
+              Verified listings, protected payments, clear refund rules, and
+              support built for international students.
             </p>
 
             <div class="hero-search">
@@ -80,7 +80,7 @@
           <div class="trust-strip four-col">
             <article>
               <strong>Verified listing</strong>
-              <p>Property and documents checked before publication.</p>
+              <p>Listing details and documents checked before it goes live.</p>
             </article>
             <article>
               <strong>Secure payment</strong>
@@ -103,7 +103,7 @@
                 <div class="compare-good">
                   <strong>Dimora</strong>
                   <ul class="feature-list">
-                    <li>Verified landlords and managed properties</li>
+                    <li>Verified listings with reviewed details</li>
                     <li>Protected payment release after arrival</li>
                     <li>Visible refund and dispute rules</li>
                     <li>Booking support before and after payment</li>
@@ -112,7 +112,7 @@
                 <div class="compare-risk">
                   <strong>Risky alternatives</strong>
                   <ul class="feature-list">
-                    <li>Unknown host identity</li>
+                    <li>Unclear listing verification</li>
                     <li>Money sent directly before arrival</li>
                     <li>Unclear cancellation terms</li>
                     <li>Little or no dispute support</li>
@@ -132,7 +132,7 @@
               </div>
               <div class="quote-card">
                 <p>
-                  “Seeing the refund rules and verified host badge made the
+                  “Seeing the refund rules and verified listing badge made the
                   decision much less stressful.”
                 </p>
                 <strong>Mateo, incoming master’s student</strong>
@@ -275,7 +275,7 @@
                     <button class="secondary-button nav-trigger" data-target="saved">
                       Compare
                     </button>
-                    <button class="primary-button nav-trigger" data-target="details">
+                    <button class="primary-button nav-trigger" data-target="details" data-listing="sodermalm-studio">
                       View details
                     </button>
                   </div>
@@ -283,14 +283,14 @@
               </article>
 
               <article class="listing-card">
-                <div class="listing-photo gradient-two"></div>
+                <div class="listing-photo listing-photo-shared-flat"></div>
                 <div class="listing-content">
                   <div class="listing-row">
                     <h3>Kungsholmen Shared Flat</h3>
                     <button class="save-chip nav-trigger" data-target="saved">Save</button>
                   </div>
                   <div class="badge-row">
-                    <span class="badge verified">Verified manager</span>
+                    <span class="badge verified">Verified listing</span>
                     <span class="badge protected">Secure booking</span>
                   </div>
                   <p class="listing-summary">Private room in a furnished shared flat near metro.</p>
@@ -302,14 +302,19 @@
                     <span>Available immediately</span>
                     <span>4.6 rating</span>
                   </div>
-                  <button class="secondary-button nav-trigger" data-target="details">
-                    View details
-                  </button>
+                  <div class="button-row">
+                    <button class="secondary-button nav-trigger" data-target="saved">
+                      Compare
+                    </button>
+                    <button class="primary-button nav-trigger" data-target="details" data-listing="kungsholmen-flat">
+                      View details
+                    </button>
+                  </div>
                 </div>
               </article>
 
               <article class="listing-card">
-                <div class="listing-photo gradient-three"></div>
+                <div class="listing-photo listing-photo-campus-room"></div>
                 <div class="listing-content">
                   <div class="listing-row">
                     <h3>Central Campus Room</h3>
@@ -328,9 +333,14 @@
                     <span>Available Sep 1</span>
                     <span>4.7 rating</span>
                   </div>
-                  <button class="secondary-button nav-trigger" data-target="details">
-                    View details
-                  </button>
+                  <div class="button-row">
+                    <button class="secondary-button nav-trigger" data-target="saved">
+                      Compare
+                    </button>
+                    <button class="primary-button nav-trigger" data-target="details" data-listing="central-campus-room">
+                      View details
+                    </button>
+                  </div>
                 </div>
               </article>
             </div>
@@ -341,7 +351,7 @@
           <div class="screen-header">
             <div>
               <div class="eyebrow">Listing details</div>
-              <h2>Sodermalm Student Studio</h2>
+              <h2 id="details-title">Sodermalm Student Studio</h2>
             </div>
             <div class="button-row">
               <button class="text-button nav-trigger" data-target="saved">Save / compare</button>
@@ -351,37 +361,37 @@
 
           <div class="details-layout">
             <div>
-              <div class="gallery-main gradient-one"></div>
+              <div class="gallery-main" id="details-gallery-main"></div>
               <div class="gallery-row">
-                <div class="gallery-thumb gradient-two"></div>
-                <div class="gallery-thumb gradient-three"></div>
-                <div class="gallery-thumb gradient-four"></div>
+                <div class="gallery-thumb" id="details-gallery-thumb-1"></div>
+                <div class="gallery-thumb" id="details-gallery-thumb-2"></div>
+                <div class="gallery-thumb" id="details-gallery-thumb-3"></div>
               </div>
             </div>
 
             <aside class="panel sticky-panel">
               <div class="price-row">
-                <strong>€820 / month</strong>
-                <span class="badge">4.8 rating</span>
+                <strong id="details-price">€820 / month</strong>
+                <span class="badge" id="details-rating">4.8 rating</span>
               </div>
               <div class="summary-row">
                 <span>Estimated total</span>
-                <strong>€3,400</strong>
+                <strong id="details-total">€3,400</strong>
               </div>
               <div class="summary-row">
                 <span>Room type</span>
-                <strong>Studio</strong>
+                <strong id="details-room-type">Studio</strong>
               </div>
               <div class="summary-row">
                 <span>Availability</span>
-                <strong>Aug 25, 2026</strong>
+                <strong id="details-availability">Aug 25, 2026</strong>
               </div>
-              <div class="badge-row">
-                <span class="badge verified">Verified landlord</span>
+              <div class="badge-row" id="details-badges">
+                <span class="badge verified">Verified listing</span>
                 <span class="badge protected">Refund policy shown</span>
               </div>
-              <button class="primary-button nav-trigger full-width" data-target="auth">
-                Reserve safely
+              <button class="primary-button nav-trigger full-width" data-target="booking-details">
+                Book now
               </button>
               <button class="secondary-button nav-trigger full-width" data-target="support">
                 Contact support
@@ -392,11 +402,11 @@
           <div class="details-trust-grid">
             <article class="panel">
               <h3>Property and room details</h3>
-              <p>
+              <p id="details-description">
                 Furnished private studio in Sodermalm with kitchenette, desk,
                 high-speed Wi-Fi, laundry access, and secure coded entry.
               </p>
-              <ul class="feature-list">
+              <ul class="feature-list" id="details-features">
                 <li>Approximate area: Medborgarplatsen, Stockholm</li>
                 <li>12 minutes to Stockholm University</li>
                 <li>Bills included in monthly price</li>
@@ -407,10 +417,10 @@
             <article class="panel">
               <h3>Verification</h3>
               <ul class="feature-list">
-                <li>Landlord identity checked</li>
+                <li>Listing owner identity checked</li>
                 <li>Property documents checked</li>
                 <li>Listing photos reviewed</li>
-                <li>Managed by a verified student housing partner</li>
+                <li>Reviewed by a verified student housing partner</li>
               </ul>
             </article>
 
@@ -427,7 +437,7 @@
               <h3>Refund and dispute rules</h3>
               <p>
                 If the property is materially different, unavailable, or the
-                host cancels, support can pause fund release and review a refund
+                booking is canceled, support can pause fund release and review a refund
                 request based on submitted evidence.
               </p>
             </article>
@@ -459,8 +469,8 @@
           <div class="two-column-block">
             <article class="panel">
               <div class="tab-row">
-                <button class="tab-button is-active" data-auth-tab="signup">Sign up</button>
-                <button class="tab-button" data-auth-tab="login">Log in</button>
+                <button class="tab-button is-active" type="button" data-auth-tab="signup">Sign up</button>
+                <button class="tab-button" type="button" data-auth-tab="login">Log in</button>
               </div>
 
               <div class="auth-panel is-active" id="signup-panel">
@@ -476,15 +486,8 @@
                   Country / nationality (optional)
                   <input type="text" value="Germany" />
                 </label>
-                <label>
-                  Role
-                  <select>
-                    <option>Renter</option>
-                    <option>Landlord</option>
-                  </select>
-                </label>
                 <button class="primary-button nav-trigger full-width" data-target="booking-details">
-                  Continue to booking
+                  Sign up
                 </button>
               </div>
 
@@ -500,8 +503,8 @@
                 <div class="inline-link-row">
                   <button class="text-link">Forgot password?</button>
                 </div>
-                <button class="primary-button nav-trigger full-width" data-target="booking-details">
-                  Log in and continue
+                <button class="primary-button nav-trigger full-width" data-target="home">
+                  Log in
                 </button>
               </div>
             </article>
@@ -522,7 +525,7 @@
           <div class="screen-header">
             <div>
               <div class="eyebrow">Booking step 1</div>
-              <h2>Personal details and booking request</h2>
+              <h2>Personal details</h2>
             </div>
             <button class="text-button nav-trigger" data-target="support">Need help?</button>
           </div>
@@ -565,7 +568,7 @@
                   <input type="text" value="Passport copy selected" />
                 </label>
                 <label class="full-span">
-                  Notes for landlord
+                  Booking note
                   <input type="text" value="I will arrive from Berlin on Aug 25." />
                 </label>
               </div>
@@ -582,26 +585,6 @@
                 Continue to payment step
               </button>
             </div>
-
-            <aside class="panel sticky-panel">
-              <h3>Booking summary</h3>
-              <div class="summary-row">
-                <span>Listing</span>
-                <strong>Sodermalm Student Studio</strong>
-              </div>
-              <div class="summary-row">
-                <span>Stay</span>
-                <strong>Aug 25 - Dec 20</strong>
-              </div>
-              <div class="summary-row">
-                <span>Verification</span>
-                <strong>Landlord + property checked</strong>
-              </div>
-              <div class="summary-row">
-                <span>Support</span>
-                <strong>Replies under 2 hours</strong>
-              </div>
-            </aside>
           </div>
         </section>
 
@@ -635,7 +618,7 @@
                 <div class="panel-section">
                   <h3>Before you pay</h3>
                   <ul class="feature-list">
-                    <li>Verification status: landlord and property verified</li>
+                    <li>Verification status: listing and property verified</li>
                     <li>Refund rule: funds can be paused if the listing is misrepresented</li>
                     <li>Support contact: live support and dispute form included</li>
                     <li>Release condition: payment is released after check-in confirmation</li>
@@ -678,7 +661,7 @@
               <h3>Protected booking summary</h3>
               <div class="summary-row">
                 <span>Booking amount today</span>
-                <strong>€940</strong>
+                <strong id="booking-payment-amount">€940</strong>
               </div>
               <div class="summary-row">
                 <span>Refund policy</span>
@@ -702,7 +685,7 @@
             <div class="eyebrow">Booking confirmed</div>
             <h2>Your booking is protected.</h2>
             <p>
-              Your landlord is verified, your payment is protected until arrival,
+              Your listing is verified, your payment is protected until arrival,
               and support remains available throughout the move-in process.
             </p>
           </div>
@@ -712,7 +695,7 @@
               <h3>Confirmation details</h3>
               <div class="summary-row"><span>Booking reference</span><strong>DIM-20481-STH</strong></div>
               <div class="summary-row"><span>Payment status</span><strong>Held securely</strong></div>
-              <div class="summary-row"><span>Landlord</span><strong>Maria Lind, verified</strong></div>
+              <div class="summary-row"><span>Listing status</span><strong>Verified and ready</strong></div>
               <div class="summary-row"><span>Next step</span><strong>Check-in details 48h before arrival</strong></div>
             </article>
 
@@ -735,28 +718,49 @@
           <div class="screen-header">
             <div>
               <div class="eyebrow">Booking dashboard</div>
-              <h2>My booking and next steps</h2>
+              <h2>My bookings</h2>
             </div>
             <button class="text-button nav-trigger" data-target="support">Support</button>
           </div>
 
-          <div class="support-grid">
+          <article class="panel empty-state-panel" id="dashboard-empty-state">
+            <h3>No bookings yet</h3>
+            <p>
+              When you complete a booking, you will see its status, payment protection,
+              next steps, and support options here.
+            </p>
+            <div class="listing-meta stacked">
+              <span>Track active bookings</span>
+              <span>Review payment status</span>
+              <span>Get move-in support</span>
+            </div>
+            <div class="button-row">
+              <button class="primary-button nav-trigger" data-target="results">
+                Browse listings
+              </button>
+              <button class="secondary-button nav-trigger" data-target="saved">
+                View saved listings
+              </button>
+            </div>
+          </article>
+
+          <div class="support-grid" id="dashboard-booked-state" hidden>
             <article class="panel">
               <h3>Booking status</h3>
               <p>Protected booking confirmed</p>
-              <p>Landlord verified</p>
+              <p>Listing + property verified</p>
               <p>Check-in pending arrival</p>
             </article>
             <article class="panel">
               <h3>Listing summary</h3>
-              <p>Sodermalm Student Studio</p>
-              <p>Aug 25 - Dec 20, 2026</p>
-              <p>12 min to university</p>
+              <p id="dashboard-listing-title">Sodermalm Student Studio</p>
+              <p id="dashboard-listing-stay">Aug 25 - Dec 20, 2026</p>
+              <p id="dashboard-listing-distance">12 min to university</p>
             </article>
             <article class="panel">
               <h3>Payment status</h3>
-              <p>€940 received</p>
-              <p>Held securely until arrival confirmation</p>
+              <p id="dashboard-payment-amount">€940 paid</p>
+              <p>Held securely until you confirm move-in</p>
             </article>
             <article class="panel">
               <h3>Refund / dispute</h3>
@@ -788,7 +792,7 @@
             <article class="panel emphasis-card">
               <h3>Why this feels safer</h3>
               <p>Your booking is protected.</p>
-              <p>Your landlord is verified.</p>
+              <p>Your listing is verified.</p>
               <p>Support available within 2 hours.</p>
             </article>
           </div>
@@ -814,14 +818,14 @@
             <div>Sodermalm Student Studio</div>
             <div>€820 / month</div>
             <div>12 min</div>
-            <div>Landlord + property verified</div>
+            <div>Listing + property verified</div>
             <div>Protected after check-in review</div>
             <div>Yes</div>
 
             <div>Kungsholmen Shared Flat</div>
             <div>€690 / month</div>
             <div>18 min</div>
-            <div>Verified manager</div>
+            <div>Listing + property verified</div>
             <div>Refundable before move-in</div>
             <div>Yes</div>
           </div>
@@ -859,7 +863,7 @@
                 Issue type
                 <select>
                   <option>Listing mismatch</option>
-                  <option>Host cancellation</option>
+                  <option>Booking cancellation</option>
                   <option>Payment question</option>
                 </select>
               </label>
@@ -874,20 +878,13 @@
               <h3>Refund policy summary</h3>
               <p>
                 Protected payments can be paused while support reviews evidence
-                related to misrepresentation, denied access, or host-side cancellation.
+                related to misrepresentation, denied access, or booking cancellation.
               </p>
             </article>
           </div>
         </section>
       </main>
 
-      <footer class="footer">
-        <button class="nav-trigger" data-target="home">Home</button>
-        <button class="nav-trigger" data-target="results">Search</button>
-        <button class="nav-trigger" data-target="saved">Saved</button>
-        <button class="nav-trigger" data-target="dashboard">Bookings</button>
-        <button class="nav-trigger" data-target="support">Help</button>
-      </footer>
     </div>
 
     <script src="script.js"></script>
